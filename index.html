@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ru" class="notranslate" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUSHI MOTO - Меню Суши</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Professional variant - barcha qurilmalar uchun -->
+<link rel="apple-touch-icon" sizes="180x180" href="./images/logo_icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./images/logo_icon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="./images/logo_icon.png">
+<link rel="manifest" href="./site.webmanifest">
+<link rel="mask-icon" href="./images/logo_icon.png" color="#ff6b6b">
+<meta name="msapplication-TileColor" content="#ff6b6b">
+<meta name="theme-color" content="#ffffff">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="light">
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <h1>
+    <img src="./images/logo_icon.png" alt="Sushi Moto" class="logo-image">
+    SUSHI MOTO
+</h1>
+                    <span class="tagline">Суши & Роллы</span>
+                </div>
+                
+                <div class="nav-actions">
+                    <div class="contact-info">
+                        <div class="phone">
+                            <i class="fas fa-phone"></i>
+                            <span>+998 94 393 98 02</span>
+                        </div>
+                        <div class="hours">
+                            <i class="fas fa-clock"></i>
+                            <span>11:00 - 23:00</span>
+                        </div>
+                    </div>
+                    
+                    <button class="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                    
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="app">
+            <!-- Categories Sidebar -->
+            <aside class="categories-sidebar">
+                <div class="categories-header">
+                    <h2><i class="fas fa-bars"></i> Категории</h2>
+                </div>
+                
+                <div class="categories-list">
+                    <button class="category-btn active" data-category="business">
+                        <i class="fas fa-utensils"></i>
+                        <span>Бизнес-ланч</span>
+                        <small>11:00-16:00</small>
+                    </button>
+                    
+                    <button class="category-btn" data-category="rolls">
+                        <i class="fas fa-roll"></i>
+                        <span>Роллы</span>
+                        <span class="badge">Хит</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="baked-rolls">
+                        <i class="fas fa-fire"></i>
+                        <span>Запеченные роллы</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="thin-rolls">
+                        <i class="fas fa-leaf"></i>
+                        <span>Тонкие роллы</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="sets">
+                        <i class="fas fa-box"></i>
+                        <span>Сеты</span>
+                        <span class="badge new">New</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="sides">
+                        <i class="fas fa-drumstick-bite"></i>
+                        <span>Гарниры / Закуски</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="udon">
+                        <i class="fas fa-bowl-food"></i>
+                        <span>Удоны</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="salads">
+                        <i class="fas fa-carrot"></i>
+                        <span>Салаты</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="soups">
+                        <i class="fas fa-bowl-rice"></i>
+                        <span>Супы</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="sushi">
+                        <i class="fas fa-fish"></i>
+                        <span>Суши</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="gunkan">
+                        <i class="fas fa-cube"></i>
+                        <span>Гунканы</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="bread">
+                        <i class="fas fa-bread-slice"></i>
+                        <span>Хлеб</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="desserts">
+                        <i class="fas fa-ice-cream"></i>
+                        <span>Десерты</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="hot-drinks">
+                        <i class="fas fa-mug-hot"></i>
+                        <span>Горячие напитки</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="cold-drinks">
+                        <i class="fas fa-glass-water"></i>
+                        <span>Прохладительные напитки</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="morse">
+                        <i class="fas fa-wine-bottle"></i>
+                        <span>Морс</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="coffee">
+                        <i class="fas fa-coffee"></i>
+                        <span>Кофе</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="milkshakes">
+                        <i class="fas fa-whiskey-glass"></i>
+                        <span>Милкшейки</span>
+                    </button>
+                    
+                    <button class="category-btn" data-category="fresh">
+                        <i class="fas fa-apple-alt"></i>
+                        <span>Фреши</span>
+                    </button>
+                </div>
+                
+                <div class="promo-banner">
+                    <div class="promo-content">
+                        <h3>Доставка за 60 минут</h3>
+                        <p>или пицца в подарок!</p>
+                        <button class="order-btn">
+                            <i class="fas fa-bolt"></i>
+                            Заказать сейчас
+                        </button>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Products Grid -->
+            <section class="products-section">
+                <div class="section-header">
+                    <div class="section-title">
+                        <h2 id="categoryTitle">Бизнес-ланч (11:00-16:00)</h2>
+                        <p id="categoryCount">4 товара</p>
+                    </div>
+                    
+                    <div class="section-filters">
+                        <div class="search-box">
+                            <i class="fas fa-search"></i>
+                            <input type="text" placeholder="Поиск в меню...">
+                        </div>
+                        
+                        <div class="sort-dropdown">
+                            <select>
+                                <option>Популярные</option>
+                                <option>Сначала дешевые</option>
+                                <option>Сначала дорогие</option>
+                                <option>По алфавиту</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="products-grid" id="productsGrid">
+                    <!-- Products will be loaded here by JavaScript -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3><i class="fas fa-shopping-cart"></i> Ваш заказ</h3>
+                <button class="close-cart">&times;</button>
+            </div>
+            <div class="cart-body">
+                <p class="empty-cart">Ваша корзина пуста</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Итого:</span>
+                    <span class="total-price">0 сум</span>
+                </div>
+                <button class="checkout-btn">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Modal for Waiter -->
+<div class="order-modal" id="orderModal">
+    <div class="order-modal-content">
+        <div class="order-modal-header">
+            <h3><i class="fas fa-clipboard-list"></i> Заказ для официанта</h3>
+            <button class="close-order">&times;</button>
+        </div>
+        
+        <div class="order-modal-body">
+            <div class="table-selection">
+                <h4><i class="fas fa-chair"></i> Выберите стол</h4>
+                <div class="table-buttons">
+                    <button class="table-btn active" data-table="1">Стол 1</button>
+                    <button class="table-btn" data-table="2">Стол 2</button>
+                    <button class="table-btn" data-table="3">Стол 3</button>
+                    <button class="table-btn" data-table="4">Стол 4</button>
+                    <button class="table-btn" data-table="5">Стол 5</button>
+                    <button class="table-btn" data-table="6">Стол 6</button>
+                    <button class="table-btn" data-table="7">VIP 1</button>
+                    <button class="table-btn" data-table="8">VIP 2</button>
+                    <button class="table-btn" data-table="9">Барная стойка</button>
+                    <button class="table-btn" data-table="10">Навынос</button>
+                </div>
+            </div>
+            
+            <div class="order-details">
+                <h4><i class="fas fa-utensils"></i> Детали заказа</h4>
+                <div class="order-items" id="orderItems">
+                    <!-- Zakaz itemlari bu yerga yuklanadi -->
+                </div>
+                
+                <div class="order-summary">
+                    <div class="summary-row">
+                        <span>Итого:</span>
+                        <span class="order-total">0 сум</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Количество блюд:</span>
+                        <span class="item-count">0</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="special-notes">
+                <h4><i class="fas fa-sticky-note"></i> Особые пожелания</h4>
+                <textarea id="orderNotes" placeholder="Например: без лука, острое, аллергия на..." rows="3"></textarea>
+            </div>
+        </div>
+        
+        <div class="order-modal-footer">
+            <button class="print-order-btn">
+                <i class="fas fa-print"></i> Распечатать чек
+            </button>
+            <button class="send-order-btn">
+                <i class="fas fa-paper-plane"></i> Отправить на кухню
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Order Success Modal -->
+<div class="success-modal" id="successModal">
+    <div class="success-content">
+        <div class="success-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <h3>Заказ отправлен!</h3>
+        <p id="successMessage">Стол 1, сумма: 0 сум</p>
+        <button class="close-success">OK</button>
+    </div>
+</div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <h3>
+    <img src="./images/logo_icon.png" alt="Sushi Moto" class="logo-image">
+    SUSHI MOTO
+</h3>
+                        <p>Лучшие суши и роллы в городе</p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="links-column">
+                        <h4>Контакты</h4>
+                        <p><i class="fas fa-phone"></i> +998 94 393 98 02</p>
+                        <p><i class="fas fa-map-marker-alt"></i> г. Кувасай, ул. Мустакиллик, 123</p>
+                        <p><i class="fas fa-clock"></i> Ежедневно: 11:00 - 23:00</p>
+                    </div>
+                    
+                    <div class="links-column">
+                        <h4>О нас</h4>
+                        <a href="#">О компании</a>
+                        <a href="#">Доставка и оплата</a>
+                        <a href="#">Отзывы</a>
+                        <a href="#">Вакансии</a>
+                    </div>
+                    
+                    <div class="links-column">
+                        <h4>Полезное</h4>
+                        <a href="#">Акции</a>
+                        <a href="#">Новинки</a>
+                        <a href="#">Бизнес-ланч</a>
+                        <a href="#">Подарочные сертификаты</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 SUSHI MOTO. Все права защищены.</p>
+                <p>Разработан Азизбек Собиров</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
